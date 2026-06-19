@@ -1,0 +1,45 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+.python-version
+
+# Generated project artifacts
+outputs/
+results/
+models/
+runs/
+checkpoints/
+data/extracted/
+data/splits/
+data/tokenization/
+data/yolo/
+
+# Logs and OS/editor files
+*.log
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+Images/
+BoundingBoxes/
+CourtesyAmounts/
+CourtesyAmounts_raw/
+LegalAmounts_raw_text/
+LegalAmounts/
+CheckImages-Test/
+CheckAnnotations-Test/
